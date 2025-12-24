@@ -1,0 +1,26 @@
+body{
+    background: rgb(112, 112, 112);
+}
+.block{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 10px;
+    border: 2px solid red;
+    border-radius: 20px;
+}
+.card{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+.txt{
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    margin-left: 20px;
+}
+.tx{
+    font-size: 30px;
+}
